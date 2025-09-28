@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ECIS - Servicios Integrales de Construcción y Mantenimiento</title>
+  <meta name="description" content="ECIS: construcción, mantenimiento e infraestructura para empresas. Atención 24/7. Más de 10 años de experiencia.">
+  <style>
+    :root{--accent:#0b6e4f;--dark:#0b2a2a;--muted:#666}
+    *{box-sizing:border-box}
+    body{font-family:Inter, Roboto, Arial, sans-serif;margin:0;color:#111;line-height:1.5}
+    header{background:linear-gradient(90deg, #0b6e4f, #0b8a66);color:#fff;padding:28px 20px}
+    .container{max-width:1100px;margin:0 auto;padding:20px}
+    nav{display:flex;justify-content:space-between;align-items:center}
+    nav .logo{font-weight:700;font-size:1.25rem}
+    nav a{color:rgba(255,255,255,0.95);text-decoration:none;margin-left:18px}
+    .hero{display:flex;flex-wrap:wrap;gap:20px;align-items:center}
+    .hero .text{flex:1;min-width:280px}
+    .hero h1{margin:6px 0;font-size:2rem}
+    .hero p{color:rgba(255,255,255,0.95);margin:0 0 12px}
+    .btn{display:inline-block;background:#fff;color:var(--accent);padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:600}
+    main{background:#f7f8f9;padding:36px 0}
+    .card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+    .card{background:#fff;border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+    h2.section{margin-top:0}
+    ul.clean{padding-left:18px}
+    .two-col{display:grid;grid-template-columns:1fr 380px;gap:20px}
+    table{width:100%;border-collapse:collapse}
+    table th, table td{padding:8px;border:1px solid #e6e6e6;text-align:left;font-size:0.95rem}
+    table th{background:#fafafa}
+    footer{background:#0f1720;color:#fff;padding:28px 20px}
+    .small{font-size:0.9rem;color:var(--muted)}
+    @media(max-width:900px){.two-col{grid-template-columns:1fr}nav a{display:none}.nav-cta{display:inline-block}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">ECIS</div>
+        <div>
+          <a href="#servicios">Servicios</a>
+          <a href="#clientes">Clientes</a>
+          <a href="#estructura">Estructura</a>
+          <a href="#contacto">Contacto</a>
+          <a class="btn nav-cta" href="#contacto">Contáctanos</a>
+        </div>
+      </nav>
+
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="text">
+          <h1 id="hero-title">ECIS — Servicios integrales de construcción, mantenimiento e infraestructura</h1>
+          <p>Empresa especializada en servicios integrales de construcción, mantenimiento y gestión de infraestructuras para empresas, con más de 10 años de experiencia en el mercado nacional.</p>
+          <a class="btn" href="#servicios">Ver servicios</a>
+        </div>
+        <div class="stats" style="min-width:240px">
+          <div class="card" style="background:rgba(255,255,255,0.95);color:var(--dark)">
+            <strong>+10 años</strong>
+            <div class="small">Experiencia en el mercado nacional</div>
+          </div>
+          <div style="height:12px"></div>
+          <div class="card" style="background:rgba(255,255,255,0.95);color:var(--dark)">
+            <strong>Atención 24/7</strong>
+            <div class="small">Soporte y respuesta ante emergencias</div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+
+      <section id="servicios">
+        <h2 class="section">Ramas de servicio</h2>
+        <div class="card-grid">
+
+          <article class="card" aria-labelledby="s1">
+            <h3 id="s1">1. Construcción General</h3>
+            <ul class="clean">
+              <li>Obra nueva (edificios corporativos, almacenes, naves industriales)</li>
+              <li>Remodelación y ampliación de espacios comerciales o industriales</li>
+              <li>Proyectos llave en mano</li>
+              <li>Dirección y gestión de obras</li>
+            </ul>
+          </article>
+
+          <article class="card" aria-labelledby="s2">
+            <h3 id="s2">2. Mantenimiento Industrial y Comercial</h3>
+            <ul class="clean">
+              <li>Mantenimiento preventivo y correctivo de instalaciones</li>
+              <li>Reparaciones estructurales</li>
+              <li>Inspecciones periódicas</li>
+              <li>Contratos de mantenimiento a largo plazo</li>
+            </ul>
+          </article>
+
+          <article class="card" aria-labelledby="s3">
+            <h3 id="s3">3. Instalaciones Técnicas</h3>
+            <ul class="clean">
+              <li>Instalación y mantenimiento de sistemas eléctricos industriales</li>
+              <li>Sistemas HVAC (climatización y ventilación)</li>
+              <li>Instalación de sistemas hidráulicos y sanitarios</li>
+              <li>Energías renovables (paneles solares, sistemas térmicos)</li>
+            </ul>
+          </article>
+
+          <article class="card" aria-labelledby="s4">
+            <h3 id="s4">4. Arquitectura y Diseño</h3>
+            <ul class="clean">
+              <li>Diseño arquitectónico funcional para empresas</li>
+              <li>Proyectos 3D y visualización</li>
+              <li>Gestión de licencias y permisos de obra</li>
+              <li>Consultoría en eficiencia energética</li>
+            </ul>
+          </article>
+
+          <article class="card" aria-labelledby="s5">
+            <h3 id="s5">5. Seguridad y Normativas</h3>
+            <ul class="clean">
+              <li>Adecuación de instalaciones a normativas vigentes (eléctrica, incendios, accesibilidad)</li>
+              <li>Instalación y mantenimiento de sistemas contra incendios</li>
+              <li>Señalética de seguridad y planes de evacuación</li>
+            </ul>
+          </article>
+
+          <article class="card" aria-labelledby="s6">
+            <h3 id="s6">6. Obras Civiles y Urbanización</h3>
+            <ul class="clean">
+              <li>Pavimentación de vías internas</li>
+              <li>Redes de agua potable y alcantarillado</li>
+              <li>Muros de contención, drenajes pluviales</li>
+              <li>Estacionamientos y espacios exteriores</li>
+            </ul>
+          </article>
+
+          <article class="card" aria-labelledby="s7">
+            <h3 id="s7">7. Atención 24/7 para Empresas</h3>
+            <ul class="clean">
+              <li>Servicio de emergencia para fallos críticos en infraestructuras</li>
+              <li>Cuadrillas móviles de respuesta rápida</li>
+              <li>Reportes digitales y trazabilidad de intervenciones</li>
+            </ul>
+          </article>
+
+        </div>
+      </section>
+
+      <section id="clientes" style="margin-top:28px">
+        <h2 class="section">Clientes objetivo</h2>
+        <div class="card">
+          <ul class="clean">
+            <li>Parques industriales y fábricas</li>
+            <li>Centros comerciales y retail</li>
+            <li>Oficinas corporativas</li>
+            <li>Clínicas y hospitales privados</li>
+            <li>Hoteles y resorts</li>
+            <li>Edificios públicos (por licitación)</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="empresa" style="margin-top:28px">
+        <h2 class="section">Sede central & Contacto</h2>
+        <div class="two-col">
+          <div>
+            <div class="card">
+              <h3>Dirección</h3>
+              <p>Av. Industria Moderna #1 500, Parque Empresarial Norte, Ciudad Futura.</p>
+
+              <h3 style="margin-top:12px">Contacto</h3>
+              <p>Teléfono: <a href="tel:+523329726482">+52 33 2972 6482</a>, <a href="tel:+523348786286">+52 3348786286</a><br>
+              Correo: <a href="mailto:ecisconstructora@gmail.com">ecisconstructora@gmail.com</a></p>
+
+              <p class="small">Web (ficticia): www.ecis-constructora.example</p>
+            </div>
+          </div>
+
+          <aside class="card">
+            <h3>Misión</h3>
+            <p>"Ofrecer soluciones
